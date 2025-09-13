@@ -1,0 +1,3 @@
+This project simulates a PLC-based automation system for a liquid mixing and heating process using RSLogix Micro Starter Lite and Ladder Logic. It automates the process of filling, heating, mixing, and releasing the contents of a tank based on various sensor inputs and timing conditions.
+
+The logic is built for the Allen-Bradley MicroLogix 1000/1100 series PLC and demonstrates how industries can automate batch processing systems in sectors such as chemical, food & beverage, and pharmaceuticals.
